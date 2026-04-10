@@ -1,21 +1,28 @@
-Backend/.env
-
 # Python
 __pycache__/
 *.py[cod]
-*.pyo
-.pytest_cache/
-.ruff_cache/
-
-# Virtual environments
+*$py.class
 .venv/
 venv/
+ENV/
+env/
+.env
 
-# OS/editor
+# Database
+*.sqlite3
+*.db
+Database/incident_clips/
+Database/incident_images/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
 .DS_Store
 Thumbs.db
 
-# Local runtime artifacts
-Database/factory.db
-Database/incident_clips/*.mp4
-Database/incident_images/
+# Frontend
+Frontend/node_modules/
+dist/
+build/
